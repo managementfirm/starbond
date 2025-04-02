@@ -1,0 +1,2 @@
+# starbond
+AUTHORIZATION PERMIT
