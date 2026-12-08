@@ -1,2 +1,1 @@
-# starbond
-AUTHORIZATION PERMIT
+https://bookingagentinfo.us14.list-manage.com/subscribe?u=ab182558281c3fcfb0ac224c4&id=8f073a71f6
